@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Learn the Ropes</title>
+    <link rel="stylesheet" href="styles/site.css">
+</head>
+<body>
+    <header>
+        <div class = "header">
+            <a href = "index.html" class = "logo"> <img src = "images/logo.webp" alt = "sailing logo" width = "400" height = "267"></a>
+            <div class = "hamb-align">
+                <div class= "title-centerer"> </div>
+                <h1> Learn the Ropes </h1>
+                <button id = "hamb-button" class = "hamb-class"> <img src = "images/hamburger-yellow.webp" alt = "hamburger button" width = "160" height = "160" loading = "lazy"> </button>
+            </div>
+            <nav id ="hamb-nav" class = "hidden">
+                <ul>
+                    <li class = "current-selection"><a href="index.html"><img src="images/home-icon.webp" alt="home page icon" width="32" height="32" loading="lazy"> Home</a></li>
+                    <li><a href="classification.html"><img src="images/sailboat-icon.webp" alt="sailboat icon" width="30" height="30" loading="lazy"> Boat Classification</a></li>
+                    <li><a href="techniques.html"><img src="images/steering-wheel-icon.webp" alt="sailboat wheel icon" width="30" height="30" loading="lazy"> Sailing Techniques</a></li>
+                    <li><a href="races.html"><img src="images/race-icon.webp" alt="race flag icon" width="30" height="30" loading="lazy"> Sailing Races</a></li>
+                </ul>
+            </nav>
+        </div>
+
+    </header>
+    <div class = "straight">
+        <!-- <img src = "images/home-page.webp" alt = "sailors hiking off sailboat"> -->
+        <picture>
+            <source media = "(min-width: 750px)" srcset="images/home-page-wide.webp">
+            <img src = "images/home-page.webp" alt = "sailboat" width = "1000" height = "667">
+        </picture>
+        <!-- Source: ChatGPT used to generate home page summary for site -->
+        <p> Sailing blends skill, strategy, and a deep connection to the water, making it both a sport and an art. This site is your guide to understanding the world of sailing—from how sailboats are classified by design, size, and purpose, to the essential techniques that harness wind and waves for efficient movement. Whether you're learning how to trim sails, navigate changing conditions, or master advanced maneuvers, you'll find clear explanations and practical insights. We also explore some of the most prolific sailing races around the world, highlighting the history, innovation, and competitive spirit that define the sport at its highest level. </p>
+    </div>
+    <div class = "reverse">
+        <img src = "images/yacht-club.webp" alt = "Sakonnet Yacht Club" width = "1000" height = "664" loading = "lazy">
+        <!-- Source: ChatGPT used to generate paragraph -->
+        <p>Since I was eight years old, I have spent my summers at the Sakonnet Yacht Club in Rhode Island learning how to sail and building a deep connection to the water. Over the years, sailing became one of the most important parts of my life, shaping how I spend each summer and steadily expanding my skills and confidence. I learned to sail a wide range of boats, including Ynglings, Optis, 420s, and many others, which gave me experience with different styles of handling, teamwork, and racing. Spending so much time on the water each summer not only made me a stronger sailor, but also taught me patience, discipline, and a lasting appreciation for the sport.</p>
+    </div>
+    <div class = "straight">
+        <img src = "images/sailing-center.webp" alt = "cornell sailing center" width = "1000" height = "563" loading = "lazy">
+        <!-- Source: ChatGPT used to generate paragraph -->
+        <p> I have worked at the Cornell Sailing Center for three years, where I have had the opportunity to teach a wide range of students in both recreational and instructional settings. During that time, I have taught summer gym classes for campers, led adult sailing lessons, and worked with students in Cornell gym sailing classes. This experience has helped me develop strong communication, leadership, and teaching skills, as I learned how to adapt my instruction to different age groups and experience levels. Working at the Sailing Center has been especially meaningful because it has allowed me to share my passion for sailing while helping others build confidence, improve their skills, and enjoy being on the water.</p>
+    </div>
+    <footer>
+        <p> Created by Will Biloski, 2026 <br> To contact: <br>
+        Email: <a href="mailto:wb292@cornell.edu">wb292@cornell.edu</a> </p>
+    </footer>
+    <script src="scripts/jquery-3.7.1.min.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
